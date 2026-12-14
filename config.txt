@@ -12,11 +12,16 @@
 #   접속자수주소: 접속자 수를 세는 서버(count_subway.jsp)의 주소. https:// 로 시작해야 합니다(앱 1.5 이상이 읽습니다).
 #              값을 비워 두면 앱에 "오늘 N명 · 누적 N명"이 보이지 않고, 앱이 그 서버에 아무것도 보내지 않습니다.
 #              서버를 옮기면 이 주소만 고치면 됩니다. 서버를 끄려면 값을 지우세요.
+#   타슈주소: 역 출구의 타슈(대전 공영자전거) 대수를 알려 주는 중계 파일(tashu.jsp)의 주소. https:// 로 시작해야 합니다(앱 2.1 이상이 읽습니다).
+#              값을 비워 두면 앱에 타슈가 보이지 않고, 앱이 그 서버에 아무것도 묻지 않습니다. 서버를 옮기면 이 주소만 고치면 됩니다.
+#              어느 대여소가 어느 역의 몇 번 출구인지는 tashu.txt 에 있습니다.
 # 예시:
 #   신고이메일: daejeon.subway@gmail.com
 #   중간종착역: 정부청사, 시청
 #   접속자수주소: https://example.com/count_subway.jsp
+#   타슈주소: https://example.com/tashu.jsp
 # ----- 아래부터 실제 데이터 -----
 신고이메일: daejeon.subway@gmail.com
 중간종착역: 정부청사
 접속자수주소: https://drj2012.cafe24.com/count_subway.jsp
+타슈주소: https://drj2012.cafe24.com/tashu.jsp
